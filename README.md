@@ -9,7 +9,7 @@
 
 ### 📹 2-Minute Demo Video
 You can find the automated browser walkthrough of the Phase 2 requirements (Registration, Worker Status, AI Constraints, Claims, Admin UI) here:
-![Phase 2 Demo Video](/home/heisenberg/.gemini/antigravity/brain/236a2059-9c9a-4a0b-80d1-297f2d0e4b75/phase_2_demo_1775296262427.webp)
+![Phase 2 Demo Video](https://drive.google.com/file/d/1O0j8CinBwvfZXM3wH-ZjJsNpX8L_LaaX/view?usp=sharing)
 
 ### 🔐 Admin Control Center Access
 To view the AI risk forecast metrics and fraud prevention matrices, run the application locally and use these credentials at `http://localhost:5173/login`:
