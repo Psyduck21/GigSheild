@@ -2,7 +2,7 @@
 train_on_real_data.py
 =====================
 Downloads 10 years of real historical weather data from Open-Meteo (free, no API key)
-and recalibrates all three GigShield ML models from it:
+and recalibrates all three ClaimPulse ML models from it:
 
   1. premium_model.py  → updates PINCODE_WATERLOGGING scores
   2. forecast_model.py → updates DISRUPTION_HISTORY with empirical probabilities

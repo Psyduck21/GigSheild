@@ -28,7 +28,7 @@ export default function WorkerDashboard() {
     <div className="page flex items-center justify-center">
       <div className="text-center">
         <div className="w-12 h-12 border-4 border-brand-border border-t-brand-red rounded-full animate-spin mx-auto mb-4"></div>
-        <p className="label-sm">Loading GigShield...</p>
+        <p className="label-sm">Loading ClaimPulse...</p>
       </div>
     </div>
   )

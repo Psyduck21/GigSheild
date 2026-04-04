@@ -38,7 +38,7 @@ export default function Login() {
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white border border-brand-border shadow-md mb-6 relative group">
             <span className="text-3xl relative z-10">🛡️</span>
           </div>
-          <h1 className="h1 mb-2">GigShield</h1>
+          <h1 className="h1 mb-2">ClaimPulse</h1>
           <p className="label-sm text-brand-dark">Parametric Income Insurance</p>
         </div>
 

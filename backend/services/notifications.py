@@ -47,7 +47,7 @@ def notify_trigger_activated(worker_id: int, trigger_type: str, zone: str, db: S
     trigger_label = trigger_names.get(trigger_type, trigger_type.title())
 
     message = (
-        f"🛡️ GigShield Alert\n"
+        f"🛡️ ClaimPulse Alert\n"
         f"{trigger_label} detected in your zone ({zone}).\n"
         f"Your coverage is now active. No action required from you.\n"
         f"We are monitoring your earnings window automatically."
@@ -85,7 +85,7 @@ def notify_payout_processed(
 def notify_premium_debited(worker_id: int, amount: float, week_label: str, db: Session):
     message = (
         f"💰 Premium Deducted: Rs.{amount:.0f} debited for coverage this week ({week_label}).\n"
-        f"Your GigShield coverage is active. Stay safe out there! 🙏"
+        f"Your ClaimPulse coverage is active. Stay safe out there! 🙏"
     )
     return send_whatsapp(worker_id, message, "premium_debit", db)
 
@@ -94,7 +94,7 @@ def notify_risk_nudge(worker_id: int, city: str, probability: float, db: Session
     message = (
         f"⚠️ Risk Alert for next week — {city.title()}: {probability:.0f}% disruption probability.\n"
         f"Consider upgrading your coverage tier for better protection.\n"
-        f"Reply UPGRADE to see options or open GigShield to compare plans."
+        f"Reply UPGRADE to see options or open ClaimPulse to compare plans."
     )
     return send_whatsapp(worker_id, message, "risk_nudge", db)
 

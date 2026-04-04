@@ -109,7 +109,7 @@ def dispute_claim(claim_id: int, req: DisputeRequest, db: Session = Depends(get_
 @router.get("/wallet/{worker_id}")
 def get_wallet(worker_id: int, db: Session = Depends(get_db)):
     """
-    Returns the worker's GigShield wallet:
+    Returns the worker's ClaimPulse wallet:
     - total_paid: all payouts already processed to their UPI
     - this_week_paid: payouts received this calendar week
     - weekly_cap: max payout they can receive per week (from their tier)

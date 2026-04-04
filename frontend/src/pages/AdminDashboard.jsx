@@ -30,8 +30,8 @@ export default function AdminDashboard() {
     </div>
   )
 
-  const m = metrics?.metrics || { total_workers: 0, active_policies: 0, payouts_processed: 0, total_payout_amount: 0 }
-
+  const m = metrics?.summary || { active_workers: 0, premiums_collected: 0, payouts_issued: 0, loss_ratio: 0 }
+  const totalClaims = metrics?.claims?.total || 0
   return (
     <div className="min-h-screen bg-[#F9FAFB] text-slate-900 font-sans">
       
@@ -41,7 +41,7 @@ export default function AdminDashboard() {
           <div className="w-8 h-8 rounded bg-brand-darkest text-white flex items-center justify-center font-bold text-lg shadow-inner">G</div>
           <div>
             <h1 className="text-white font-bold tracking-wide">Insurer Dashboard</h1>
-            <p className="text-brand-border text-[10px] uppercase tracking-widest font-medium">GigShield Control Center</p>
+            <p className="text-brand-border text-[10px] uppercase tracking-widest font-medium">ClaimPulse Control Center</p>
           </div>
         </div>
         <div className="flex items-center gap-4">
@@ -58,22 +58,22 @@ export default function AdminDashboard() {
           <div className="grid grid-cols-4 gap-4">
             <div className="card p-5">
               <p className="text-slate-500 text-sm font-medium mb-1">Active Policies</p>
-              <p className="text-3xl font-bold text-slate-900">{m.active_policies}</p>
+              <p className="text-3xl font-bold text-slate-900">{m.active_workers}</p>
               <p className="text-xs text-emerald-600 font-medium mt-2 flex items-center gap-1">↑ 4.2% from last week</p>
             </div>
             <div className="card p-5">
-              <p className="text-slate-500 text-sm font-medium mb-1">Total Workers</p>
-              <p className="text-3xl font-bold text-brand-darkest">{m.total_workers}</p>
+              <p className="text-slate-500 text-sm font-medium mb-1">Total Premiums</p>
+              <p className="text-3xl font-bold text-brand-darkest">₹{m.premiums_collected.toLocaleString()}</p>
               <p className="text-xs text-emerald-600 font-medium mt-2 flex items-center gap-1">↑ 2.1% growth</p>
             </div>
             <div className="card p-5 border-l-4 border-l-brand-red">
               <p className="text-slate-500 text-sm font-medium mb-1">Payouts Processed</p>
-              <p className="text-3xl font-bold text-brand-red">{m.payouts_processed}</p>
+              <p className="text-3xl font-bold text-brand-red">{totalClaims}</p>
               <p className="text-xs font-bold uppercase tracking-widest text-slate-400 mt-2">Zero-Touch Automation</p>
             </div>
             <div className="card p-5">
               <p className="text-slate-500 text-sm font-medium mb-1">Capital Disbursed</p>
-              <p className="text-3xl font-bold text-slate-900">₹{m.total_payout_amount.toLocaleString()}</p>
+              <p className="text-3xl font-bold text-slate-900">₹{m.payouts_issued.toLocaleString()}</p>
               <p className="text-xs text-brand-red font-bold tracking-widest uppercase mt-2">Via Razorpay UPI</p>
             </div>
           </div>

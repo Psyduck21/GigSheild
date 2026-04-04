@@ -1,5 +1,5 @@
 """
-GigShield FastAPI Application Entry Point.
+ClaimPulse FastAPI Application Entry Point.
 """
 
 import asyncio
@@ -17,11 +17,11 @@ async def lifespan(app: FastAPI):
     """Run startup and shutdown tasks."""
     # Create all DB tables
     create_tables()
-    print("[GigShield] Database tables ready.")
+    print("[ClaimPulse] Database tables ready.")
 
     # Start the trigger monitoring loop as a background task
     monitor_task = asyncio.create_task(trigger_monitor_loop())
-    print("[GigShield] Trigger monitor started.")
+    print("[ClaimPulse] Trigger monitor started.")
 
     yield
 
@@ -31,11 +31,11 @@ async def lifespan(app: FastAPI):
         await monitor_task
     except asyncio.CancelledError:
         pass
-    print("[GigShield] Shutdown complete.")
+    print("[ClaimPulse] Shutdown complete.")
 
 
 app = FastAPI(
-    title="GigShield API",
+    title="ClaimPulse API",
     description="Parametric income insurance for India's gig delivery workers.",
     version="2.0.0",
     lifespan=lifespan
@@ -61,7 +61,7 @@ app.include_router(admin.router)
 @app.get("/")
 def root():
     return {
-        "service": "GigShield API",
+        "service": "ClaimPulse API",
         "version": "2.0.0",
         "docs": "/docs",
         "status": "running"

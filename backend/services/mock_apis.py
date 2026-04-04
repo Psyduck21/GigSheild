@@ -1,5 +1,5 @@
 """
-GigShield External API Service — Real HTTP calls with smart fallbacks.
+ClaimPulse External API Service — Real HTTP calls with smart fallbacks.
 
 APIs used:
   1. OpenWeatherMap    — rainfall, temperature, heat index  (needs free API key)
@@ -486,7 +486,7 @@ def get_platform_health(platform: str, city: str) -> dict:
 
 def get_worker_gps(worker_id: int) -> dict:
     """
-    In production: real GPS + accelerometer data from the GigShield mobile app.
+    In production: real GPS + accelerometer data from the ClaimPulse mobile app.
     Simulated here with realistic variance — genuine workers show natural GPS drift.
     """
     return {
@@ -499,7 +499,7 @@ def get_worker_gps(worker_id: int) -> dict:
             weights=[70, 15, 10, 5]
         )[0],
         "tower_match": random.choices([True, True, True, False], weights=[85, 8, 5, 2])[0],
-        "source": "Simulated GPS feed (real data from GigShield app in production)"
+        "source": "Simulated GPS feed (real data from ClaimPulse app in production)"
     }
 
 

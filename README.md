@@ -1,14 +1,28 @@
-# GigShield — Parametric Income Insurance for India's Delivery Economy
+# ClaimPulse — Parametric Income Insurance for India's Delivery Economy
 
 > **Guidewire DEVTrails 2026 | University Hackathon**
 > Phase 1 Submission | Deadline: March 20, 2026
 
 ---
 
+## 🏆 Phase 2: Automation & Protection Deliverables
+
+### 📹 2-Minute Demo Video
+You can find the automated browser walkthrough of the Phase 2 requirements (Registration, Worker Status, AI Constraints, Claims, Admin UI) here:
+![Phase 2 Demo Video](/home/heisenberg/.gemini/antigravity/brain/236a2059-9c9a-4a0b-80d1-297f2d0e4b75/phase_2_demo_1775296262427.webp)
+
+### 🔐 Admin Control Center Access
+To view the AI risk forecast metrics and fraud prevention matrices, run the application locally and use these credentials at `http://localhost:5173/login`:
+- **Username:** `admin`
+- **Password:** `admin123`
+*(Select the "Admin" role at the bottom of the form before submitting)*
+
+---
+
 ## Table of Contents
 
 - [Inspiration](#inspiration)
-- [What GigShield Does](#what-gigshield-does)
+- [What ClaimPulse Does](#what-claimpulse-does)
 - [Problem Statement](#problem-statement)
 - [Target Persona — Who Is Our User, Really?](#target-persona--who-is-our-user-really)
 - [Real-World Scenarios](#real-world-scenarios)
@@ -40,15 +54,15 @@ The income model of a food delivery partner is a step function. Working conditio
 
 Independent research and IMD weather event data indicate that delivery partners in tier-1 Indian cities lose 20 to 30 percent of monthly income to these disruptions annually. No insurance product available in India today compensates for this specific risk. The existing insurance market offers health, life, and vehicle products — none of which address the core financial vulnerability of a gig worker: lost hours during an uncontrollable external event.
 
-GigShield was built to close that gap.
+ClaimPulse was built to close that gap.
 
 ---
 
-## What GigShield Does
+## What ClaimPulse Does
 
-GigShield is an AI-powered parametric income insurance platform built exclusively for food delivery partners on Zomato and Swiggy. It monitors real-time external disruption signals and automatically processes income compensation payouts when predefined thresholds are breached — without the worker filing a claim, opening an app, or taking any action at all.
+ClaimPulse is an AI-powered parametric income insurance platform built exclusively for food delivery partners on Zomato and Swiggy. It monitors real-time external disruption signals and automatically processes income compensation payouts when predefined thresholds are breached — without the worker filing a claim, opening an app, or taking any action at all.
 
-**Coverage scope:** Loss of income only. Vehicle repair, health, accident, and life coverage are explicitly excluded. GigShield insures one thing precisely: the wages a delivery partner could not earn because an external event stopped them from working.
+**Coverage scope:** Loss of income only. Vehicle repair, health, accident, and life coverage are explicitly excluded. ClaimPulse insures one thing precisely: the wages a delivery partner could not earn because an external event stopped them from working.
 
 **Pricing model:** Weekly premiums ranging from Rs. 29 to Rs. 89, structured to align with Zomato and Swiggy's 7-day payment settlement cycle. Premiums are calculated at pin-code level using hyper-local risk factors — not broad city averages.
 
@@ -75,7 +89,7 @@ India's food delivery partners earn income on a delivery-by-delivery basis with 
 
 A full-time delivery partner earning approximately Rs. 5,500 per week can lose 20 to 30 percent of that income during a single disruption event. No insurance product currently available in India compensates for this specific risk category. When disruptions occur, workers bear the entire financial loss with no mechanism for recovery.
 
-GigShield is designed to close this gap with a product that is automated, affordable, and aligned with how delivery workers actually earn and spend money.
+ClaimPulse is designed to close this gap with a product that is automated, affordable, and aligned with how delivery workers actually earn and spend money.
 
 ---
 
@@ -89,7 +103,7 @@ Food delivery was chosen over e-commerce or grocery delivery for a precise reaso
 
 Meet **Ramesh**, our primary persona. Ramesh is 27 years old, lives in a rented one-room apartment in Koramangala, Bengaluru, and delivers for both Zomato and Swiggy simultaneously to maximise order density. He earns between Rs. 800 and Rs. 1,100 on a good day and between Rs. 0 and Rs. 200 on a day with heavy rain. He has no savings buffer beyond two weeks of expenses. He has a bank account and is comfortable with UPI — he uses GPay daily. He is not comfortable reading long documents or navigating complex apps. He has never purchased any insurance product. When asked, he describes insurance as *"something for people with steady salaries."*
 
-Ramesh is not a passive participant waiting to be educated about insurance. He is a practical person who will adopt a product exactly as quickly as it proves its value to him — and not one day sooner. GigShield is built around that reality.
+Ramesh is not a passive participant waiting to be educated about insurance. He is a practical person who will adopt a product exactly as quickly as it proves its value to him — and not one day sooner. ClaimPulse is built around that reality.
 
 ### Worker Profile
 
@@ -107,7 +121,7 @@ Ramesh is not a passive participant waiting to be educated about insurance. He i
 
 ### Why This Persona Loses More Than Others
 
-A food delivery worker's income is entirely tied to the real-time availability of restaurant orders and passable roads. The income curve is a step function: working conditions → orders assigned → money earned. Any disruption that breaks the first link destroys the rest. This makes food delivery the highest-risk sub-segment within gig work for parametric income loss insurance — and the correct starting point for GigShield's initial product.
+A food delivery worker's income is entirely tied to the real-time availability of restaurant orders and passable roads. The income curve is a step function: working conditions → orders assigned → money earned. Any disruption that breaks the first link destroys the rest. This makes food delivery the highest-risk sub-segment within gig work for parametric income loss insurance — and the correct starting point for ClaimPulse's initial product.
 
 ---
 
@@ -115,21 +129,21 @@ A food delivery worker's income is entirely tied to the real-time availability o
 
 ### Scenario 1 — Heavy Rainfall in Mumbai
 
-Rainfall in a worker's pin code crosses 50mm per hour. Zomato order volumes in that zone drop by 72 percent within 40 minutes. GigShield detects both signals independently, confirms the disruption, completes a fraud validation check, and credits Rs. 320 to the worker's UPI account before the end of the day. The worker does not open the app or file anything.
+Rainfall in a worker's pin code crosses 50mm per hour. Zomato order volumes in that zone drop by 72 percent within 40 minutes. ClaimPulse detects both signals independently, confirms the disruption, completes a fraud validation check, and credits Rs. 320 to the worker's UPI account before the end of the day. The worker does not open the app or file anything.
 
 ### Scenario 2 — Severe AQI Alert in Delhi
 
-Delhi AQI reaches 418. The government activates GRAP Stage 4 outdoor restrictions for 11 districts. GigShield detects the AQI breach via the OpenAQ API, cross-validates against the government advisory for the worker's district, and initiates a partial payout. The worker receives a WhatsApp notification confirming coverage activation and expected credit time.
+Delhi AQI reaches 418. The government activates GRAP Stage 4 outdoor restrictions for 11 districts. ClaimPulse detects the AQI breach via the OpenAQ API, cross-validates against the government advisory for the worker's district, and initiates a partial payout. The worker receives a WhatsApp notification confirming coverage activation and expected credit time.
 
 ### Scenario 3 — Platform Outage (Differentiator Scenario)
 
 Zomato's backend goes down across Bengaluru for three hours. Orders cannot be assigned to delivery partners. Workers are logged in, available, and unable to earn — not because of weather or a civic event, but because a third-party server failed.
 
-No existing insurance product in India covers this risk. GigShield does. The mock Zomato API returning zero order assignments for 90+ minutes serves as the primary trigger. The system cross-checks whether the competing platform (Swiggy) is still operational in the same zone. If Swiggy is running normally, the worker receives a 50 percent payout reflecting partial income redundancy. If the worker is registered on Zomato only, they receive 100 percent of the daily coverage cap.
+No existing insurance product in India covers this risk. ClaimPulse does. The mock Zomato API returning zero order assignments for 90+ minutes serves as the primary trigger. The system cross-checks whether the competing platform (Swiggy) is still operational in the same zone. If Swiggy is running normally, the worker receives a 50 percent payout reflecting partial income redundancy. If the worker is registered on Zomato only, they receive 100 percent of the daily coverage cap.
 
 ### Scenario 4 — Local Bandh in Bengaluru
 
-An unplanned general strike shuts down three Bengaluru districts. Roads are blocked and restaurant operations are suspended. GigShield detects "bandh" mentions across three or more verified news sources within 45 minutes, cross-validates with traffic API data confirming road blockages in the worker's zone, and activates coverage for the disruption window.
+An unplanned general strike shuts down three Bengaluru districts. Roads are blocked and restaurant operations are suspended. ClaimPulse detects "bandh" mentions across three or more verified news sources within 45 minutes, cross-validates with traffic API data confirming road blockages in the worker's zone, and activates coverage for the disruption window.
 
 ---
 
@@ -196,7 +210,7 @@ Zomato and Swiggy settle payments to delivery partners on a 7-day cycle. A month
 
 ### Hyper-Local Dynamic Pricing
 
-GigShield prices at pin-code level, not city level. A worker in flood-prone Andheri East (Mumbai) and a worker in historically dry Powai are not the same risk — and should not pay the same premium.
+ClaimPulse prices at pin-code level, not city level. A worker in flood-prone Andheri East (Mumbai) and a worker in historically dry Powai are not the same risk — and should not pay the same premium.
 
 ```
 Final Weekly Premium =
@@ -228,7 +242,7 @@ A worker in a low-disruption zone of Pune on the same plan during the same perio
 
 **Seasonal Premium Lock**
 
-Before monsoon season, GigShield offers workers the option to lock their premium at a fixed rate for 12 weeks. Workers receive cost certainty; the platform receives advance policy commitments — a standard actuarial mechanism applied to the gig worker context.
+Before monsoon season, ClaimPulse offers workers the option to lock their premium at a fixed rate for 12 weeks. Workers receive cost certainty; the platform receives advance policy commitments — a standard actuarial mechanism applied to the gig worker context.
 
 > **Design challenge acknowledged:** Hyper-local pricing produces more accurate risk profiles but also creates zones where actuarially correct premiums exceed what the target user can afford. The Worker Resilience Modifier and Multi-App Discount are deliberate mechanisms to keep premiums accessible for high-risk zones while maintaining a financially viable product. The tension between actuarial accuracy and affordability required explicit design decisions rather than pure model optimisation.
 
@@ -236,7 +250,7 @@ Before monsoon season, GigShield offers workers the option to lock their premium
 
 ## Parametric Trigger System
 
-Every trigger in GigShield requires **two independent data sources** to confirm before a payout is initiated. A single API signal is never sufficient — a rain alert at 3 AM does not cause income loss. Dual-source validation ensures payouts fire only when disruptions have actually affected the worker's earning capacity.
+Every trigger in ClaimPulse requires **two independent data sources** to confirm before a payout is initiated. A single API signal is never sufficient — a rain alert at 3 AM does not cause income loss. Dual-source validation ensures payouts fire only when disruptions have actually affected the worker's earning capacity.
 
 ### Trigger 1 — Heavy Rainfall
 
@@ -294,7 +308,7 @@ Every trigger in GigShield requires **two independent data sources** to confirm 
 
 ## Zero-Touch Claims Experience
 
-The most critical design decision in GigShield is that **workers never file a claim**. Detection, validation, fraud check, payout calculation, and transfer are fully automated. A delivery partner mid-shift will not stop to open an insurance app during a disruption. The product delivers value only if it works without requiring anything from the worker.
+The most critical design decision in ClaimPulse is that **workers never file a claim**. Detection, validation, fraud check, payout calculation, and transfer are fully automated. A delivery partner mid-shift will not stop to open an insurance app during a disruption. The product delivers value only if it works without requiring anything from the worker.
 
 **What the worker experiences during a rain disruption:**
 
@@ -333,7 +347,7 @@ Two messages. No app opened. No form submitted. Full value delivered.
 
 ## Fraud Detection System
 
-Parametric insurance is uniquely vulnerable to fraud because payouts trigger automatically on external data. GigShield addresses **six fraud patterns specific to the delivery worker context**, structured as a two-layer detection pipeline.
+Parametric insurance is uniquely vulnerable to fraud because payouts trigger automatically on external data. ClaimPulse addresses **six fraud patterns specific to the delivery worker context**, structured as a two-layer detection pipeline.
 
 ### Fraud Pattern 1 — GPS Spoofing
 
@@ -416,7 +430,7 @@ Auto-approve  Light review        Human queue
 
 ### 1. The Differentiation — Genuine Worker vs. Bad Actor
 
-A genuinely stranded delivery partner and a GPS-spoofing bad actor produce fundamentally different data signatures across multiple channels simultaneously. GigShield's detection does not rely on GPS as a trusted source — it treats GPS as one signal among many, any single one of which can be faked, but which collectively cannot all be faked at once without triggering detectable inconsistencies.
+A genuinely stranded delivery partner and a GPS-spoofing bad actor produce fundamentally different data signatures across multiple channels simultaneously. ClaimPulse's detection does not rely on GPS as a trusted source — it treats GPS as one signal among many, any single one of which can be faked, but which collectively cannot all be faked at once without triggering detectable inconsistencies.
 
 **Signal stack used for differentiation:**
 
@@ -435,7 +449,7 @@ The rule: **a claim is approved only when GPS + cellular tower + accelerometer +
 
 ### 2. The Data — Beyond GPS Coordinates
 
-The following specific data points form the anti-spoofing detection stack, collected via the GigShield mobile app with worker consent at onboarding.
+The following specific data points form the anti-spoofing detection stack, collected via the ClaimPulse mobile app with worker consent at onboarding.
 
 **Device-Level Signals:**
 - **Cellular network tower ID and signal strength** — registered via Android TelephonyManager. Tower ID is bound to the physical location of the antenna, not the GPS chip, and cannot be faked by a software GPS spoofing application.
@@ -459,19 +473,19 @@ The following specific data points form the anti-spoofing detection stack, colle
 
 The challenge: a genuine worker experiencing a real disruption may also experience a network drop, GPS signal loss, or phone restart — all of which produce data artifacts that superficially resemble spoofing signals. The system must be adversarially robust without becoming adversarial toward honest workers.
 
-**GigShield's three-tier flagging approach:**
+**ClaimPulse's three-tier flagging approach:**
 
 **Tier 1 — Auto-Approve (Fraud Score 0–39):** No friction. Worker receives payout and notification automatically.
 
 **Tier 2 — Silent Review (Fraud Score 40–69):** The claim is not rejected and the worker is not notified of a flag. The system initiates a 30-minute background verification using secondary signals (tower ID, accelerometer pattern, peer-group check). If secondary signals are consistent, the claim auto-approves within 30 minutes with no worker-facing difference from a Tier 1 outcome. The worker experiences a slight delay — not a rejection. If secondary signals confirm fraud, the claim escalates to Tier 3.
 
-**Tier 3 — Transparent Human Review (Fraud Score 70+):** The worker receives a neutral WhatsApp message: *"We're running a quick check on your coverage activation. You'll hear from us in 4 hours. If you have questions, reply HELP."* No accusation. If the human review team does not resolve the claim within four hours, the claim auto-approves with a 10% goodwill bonus — GigShield's operational delays are never transferred to honest workers as financial uncertainty.
+**Tier 3 — Transparent Human Review (Fraud Score 70+):** The worker receives a neutral WhatsApp message: *"We're running a quick check on your coverage activation. You'll hear from us in 4 hours. If you have questions, reply HELP."* No accusation. If the human review team does not resolve the claim within four hours, the claim auto-approves with a 10% goodwill bonus — ClaimPulse's operational delays are never transferred to honest workers as financial uncertainty.
 
 **Network Drop Handling (Genuine Bad Weather):**
 
 A common honest-worker scenario: severe rain causes intermittent mobile data loss. The worker's GPS updates stop for 20 minutes, then resume from a slightly inconsistent location as the device reconnects via a different tower. This is a known pattern of genuine network degradation — not spoofing.
 
-GigShield handles this via **Weather-Correlated Connectivity Tolerance**: if the trigger event is confirmed (e.g., 50mm/hour rainfall in the zone) and other workers in the same pin code also show GPS update gaps during the same window, the intermittent data is attributed to network degradation. The peer-group is the ground truth, not the individual device.
+ClaimPulse handles this via **Weather-Correlated Connectivity Tolerance**: if the trigger event is confirmed (e.g., 50mm/hour rainfall in the zone) and other workers in the same pin code also show GPS update gaps during the same window, the intermittent data is attributed to network degradation. The peer-group is the ground truth, not the individual device.
 
 **Appeals:** Any worker whose claim is rejected may appeal via WhatsApp or in-app within 72 hours. The worker is informed of the specific data inconsistency that triggered the rejection — without exposing the full detection logic. Successful appeals result in a corrected payout with a goodwill bonus.
 
@@ -479,7 +493,7 @@ GigShield handles this via **Weather-Correlated Connectivity Tolerance**: if the
 
 ## Instant Payout System
 
-Traditional insurance claim settlement takes 14 to 30 days — functionally useless for a delivery worker who lost income today. GigShield's payout SLA is **under two hours** from trigger detection to UPI credit.
+Traditional insurance claim settlement takes 14 to 30 days — functionally useless for a delivery worker who lost income today. ClaimPulse's payout SLA is **under two hours** from trigger detection to UPI credit.
 
 ### Payout Calculation
 
@@ -512,7 +526,7 @@ If the disruption lasts more than four hours, a duration bonus of 20 percent of 
 Design principle: a delivery partner should understand their entire insurance situation in under five seconds, on a small screen, without reading closely.
 
 ```
-GigShield                                         [Account]
+ClaimPulse                                         [Account]
 Shield Plan | Active | March 16 – 22
 ---------------------------------------------------------
 THIS WEEK
@@ -546,7 +560,7 @@ The income-protected figure is displayed alongside earnings — making the produ
 ### Admin and Insurer Dashboard (Desktop Web)
 
 ```
-GigShield Admin Dashboard                   Week of March 16–22, 2026
+ClaimPulse Admin Dashboard                   Week of March 16–22, 2026
 ------------------------------------------------------------------------
 KEY METRICS
 
@@ -596,7 +610,7 @@ FRAUD DETECTION SUMMARY
 [Pin-Code Risk Heatmap]    [Export Weekly Report]    [Manage Policies]
 ```
 
-**Capital Reserve Alert — Design Rationale:** Parametric insurance carries concentrated payout risk — a single weather event can trigger thousands of simultaneous claims. GigShield's forecasting model generates next-week payout exposure estimates by city zone. When projected exposure exceeds reserve balance, the system surfaces an actionable alert **before** the risk window opens — not after claims have already been filed. This feature demonstrates an understanding of insurance operations as a financial instrument, not just a technology product.
+**Capital Reserve Alert — Design Rationale:** Parametric insurance carries concentrated payout risk — a single weather event can trigger thousands of simultaneous claims. ClaimPulse's forecasting model generates next-week payout exposure estimates by city zone. When projected exposure exceeds reserve balance, the system surfaces an actionable alert **before** the risk window opens — not after claims have already been filed. This feature demonstrates an understanding of insurance operations as a financial instrument, not just a technology product.
 
 ---
 
@@ -618,7 +632,7 @@ The insurer and admin interface is delivered as a standard web application optim
 
 ## AI and ML Architecture — How It Actually Works
 
-GigShield uses three distinct AI/ML components, each with a specific job, specific inputs, and a specific output that connects to the next stage of the product flow.
+ClaimPulse uses three distinct AI/ML components, each with a specific job, specific inputs, and a specific output that connects to the next stage of the product flow.
 
 ### 1. Premium Calculation Model — XGBoost Gradient Boosted Trees
 
@@ -676,7 +690,7 @@ GigShield uses three distinct AI/ML components, each with a specific job, specif
 
 ## Codebase Architecture & Tech Stack
 
-GigShield is architected as a modern, decoupled monolithic application with separate frontend and backend services.
+ClaimPulse is architected as a modern, decoupled monolithic application with separate frontend and backend services.
 
 **1. Frontend (Worker & Admin Portal)**
 - React 18 + Vite for lightning-fast builds
@@ -756,13 +770,13 @@ npm run dev
 
 ## Accomplishments We're Proud Of
 
-**Platform outage as an insurable event.** No existing insurance product in India covers income loss caused by a delivery platform's server outage. GigShield's Trigger 5 specifically addresses this: if Zomato goes down across a city for 90+ minutes and the worker was demonstrably active when the outage began, GigShield pays. This is a genuine product innovation, not a repackaging of existing parametric structures.
+**Platform outage as an insurable event.** No existing insurance product in India covers income loss caused by a delivery platform's server outage. ClaimPulse's Trigger 5 specifically addresses this: if Zomato goes down across a city for 90+ minutes and the worker was demonstrably active when the outage began, ClaimPulse pays. This is a genuine product innovation, not a repackaging of existing parametric structures.
 
-**A fraud architecture that does not punish honest workers.** The three-tier flagging system means a worker whose claim is under investigation experiences at most a 30-minute delay — not a rejection notice. The four-hour human review SLA with an automatic goodwill bonus if breached ensures GigShield's operational constraints are never transferred to the worker as financial uncertainty.
+**A fraud architecture that does not punish honest workers.** The three-tier flagging system means a worker whose claim is under investigation experiences at most a 30-minute delay — not a rejection notice. The four-hour human review SLA with an automatic goodwill bonus if breached ensures ClaimPulse's operational constraints are never transferred to the worker as financial uncertainty.
 
 **The anti-spoofing multi-signal stack.** Making GPS spoofing alone insufficient — requiring fraudsters to simultaneously fake cellular tower registration, device motion data, app session behaviour, and statistical consistency with 40 surrounding workers — is a meaningful architectural step beyond the GPS-check approach the Market Crash scenario demonstrated is obsolete.
 
-**Capital reserve alert in the admin dashboard.** Most insurance product submissions focus entirely on the worker-facing experience. GigShield's admin dashboard includes a forward-looking capital reserve alert that flags projected payout exposure shortfalls before the risk window opens. This reflects an understanding of how parametric insurance products operate as financial instruments — not just as technology products.
+**Capital reserve alert in the admin dashboard.** Most insurance product submissions focus entirely on the worker-facing experience. ClaimPulse's admin dashboard includes a forward-looking capital reserve alert that flags projected payout exposure shortfalls before the risk window opens. This reflects an understanding of how parametric insurance products operate as financial instruments — not just as technology products.
 
 ---
 
@@ -800,17 +814,17 @@ Building for users who do not want to use your product — who have never engage
 
 ### Beyond the Hackathon
 
-GigShield's architecture is segment-agnostic. The same parametric engine, fraud detection stack, and weekly pricing model can be extended to e-commerce delivery partners (Amazon/Flipkart) and grocery Q-commerce workers (Zepto/Blinkit) with persona-specific trigger calibration. The platform outage trigger has no equivalent in the market for any gig worker segment — representing a genuine addressable gap in each vertical.
+ClaimPulse's architecture is segment-agnostic. The same parametric engine, fraud detection stack, and weekly pricing model can be extended to e-commerce delivery partners (Amazon/Flipkart) and grocery Q-commerce workers (Zepto/Blinkit) with persona-specific trigger calibration. The platform outage trigger has no equivalent in the market for any gig worker segment — representing a genuine addressable gap in each vertical.
 
 The regulatory pathway in India runs through IRDAI's sandbox framework for parametric products, which has approved climate-linked parametric structures for agriculture. The same regulatory logic applies to urban gig worker income insurance, and the framework exists to support a compliant product launch.
 
-India's gig workforce is projected to reach 23.5 million workers by 2030. GigShield is designed to be the financial infrastructure layer that makes income security accessible for all of them.
+India's gig workforce is projected to reach 23.5 million workers by 2030. ClaimPulse is designed to be the financial infrastructure layer that makes income security accessible for all of them.
 
 ---
 
 ## Coverage Exclusions
 
-GigShield covers a single, clearly defined risk: **income lost because an external, uncontrollable disruption prevented the worker from completing deliveries.**
+ClaimPulse covers a single, clearly defined risk: **income lost because an external, uncontrollable disruption prevented the worker from completing deliveries.**
 
 The following are explicitly excluded from coverage under all plans:
 
@@ -826,4 +840,4 @@ These exclusions are not limitations of ambition — they are deliberate product
 
 ---
 
-*Guidewire DEVTrails 2026 — GigShield*
+*Guidewire DEVTrails 2026 — ClaimPulse*

@@ -96,7 +96,7 @@ export default function Register() {
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-3 mb-2 group">
             <div className="w-10 h-10 rounded-lg bg-brand-red flex items-center justify-center text-white text-xl font-bold shadow-md">G</div>
-            <span className="h1 text-2xl">GigShield</span>
+            <span className="h1 text-2xl">ClaimPulse</span>
           </div>
           <p className="label-sm tracking-wide text-brand-dark">Parametric income protection</p>
         </div>
@@ -260,7 +260,7 @@ export default function Register() {
             <div className="flex flex-col gap-6 p-6 animate-fade-in">
               <div>
                 <h2 className="h2 mb-2">Payout Details</h2>
-                <p className="text-slate-600 text-sm">GigShield sends UPI payouts within 2 hours of an event.</p>
+                <p className="text-slate-600 text-sm">ClaimPulse sends UPI payouts within 2 hours of an event.</p>
               </div>
               
               <div className="relative">

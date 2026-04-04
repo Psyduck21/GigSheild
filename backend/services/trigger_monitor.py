@@ -1,5 +1,5 @@
 """
-Trigger Monitor — the heart of GigShield's zero-touch claim system.
+Trigger Monitor — the heart of ClaimPulse's zero-touch claim system.
 Runs as a background task. Polls 5 mock APIs every 60 seconds.
 When dual-source validation confirms a disruption, auto-initiates claims for all affected workers.
 """

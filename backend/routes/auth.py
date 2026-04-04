@@ -143,7 +143,7 @@ def verify_otp(req: OTPRequest, db: Session = Depends(get_db)):
         policy = existing_policy
 
     return {
-        "message": "Welcome to GigShield! Your coverage is now active.",
+        "message": "Welcome to ClaimPulse! Your coverage is now active.",
         "worker": {
             "id": worker.id,
             "name": worker.name,
