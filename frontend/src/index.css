@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F9FAFB] text-slate-800 font-sans antialiased overflow-x-hidden;
+    /* Clean light gray background */
+  }
+}
+
+@layer components {
+  /* Generic Page Wrapper */
+  .page {
+    @apply min-h-screen relative;
+  }
+  
+  .page ::selection {
+    @apply bg-brand-blush text-brand-darkest;
+  }
+
+  /* Card Component */
+  .card {
+    @apply bg-white border border-brand-border rounded-xl shadow-sm;
+  }
+
+  /* Stat Card (Blush) */
+  .stat-card {
+    @apply bg-brand-blush border border-brand-border rounded-lg p-3;
+  }
+  
+  /* Alert Card */
+  .alert-card {
+    @apply bg-brand-blush border border-brand-mid rounded-xl p-4;
+  }
+
+  /* Base Typography */
+  .h1 { @apply font-heading font-bold text-3xl tracking-tight text-slate-900; }
+  .h2 { @apply font-heading font-bold text-2xl tracking-tight text-slate-900; }
+  .h3 { @apply font-heading font-bold text-xl tracking-tight text-slate-900; }
+  .label-sm { @apply text-xs font-medium text-slate-500 uppercase tracking-widest; }
+
+  /* Interactive Elements */
+  .input {
+    @apply w-full px-4 py-3 bg-white border border-slate-200 rounded-lg text-sm text-slate-900 
+           focus:outline-none focus:ring-2 focus:ring-brand-red/20 focus:border-brand-red 
+           transition-all shadow-sm placeholder-slate-400;
+  }
+
+  .btn-primary {
+    @apply flex items-center justify-center px-4 py-2.5 bg-brand-red text-white text-sm font-medium rounded-lg
+           hover:bg-brand-dark focus:ring-4 focus:ring-brand-red/20 transition-all outline-none border border-brand-red;
+  }
+  
+  .btn-secondary {
+    @apply flex items-center justify-center px-4 py-2.5 bg-brand-blush text-brand-darkest text-sm font-medium rounded-lg
+           hover:bg-[#f9dede] focus:ring-4 focus:ring-brand-red/20 transition-all outline-none border border-brand-border-med;
+  }
+
+  /* Badges & Pills */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium whitespace-nowrap;
+  }
+  .badge-red { @apply bg-brand-red text-white; }
+  .badge-blush { @apply bg-brand-blush text-brand-dark border border-brand-border; }
+
+  /* Custom Layout Utilities */
+  .divider { @apply h-px bg-brand-border my-2; }
+  .divider-inner { @apply h-px bg-brand-blush my-2; }
+  
+  /* Progress Bars */
+  .progress-bg { @apply h-1.5 w-full bg-brand-border rounded-full overflow-hidden; }
+  .progress-fill { @apply h-full bg-brand-red rounded-full transition-all duration-500; }
+}
+
+/* Custom Scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
