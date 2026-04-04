@@ -199,7 +199,12 @@ def get_aqi_data(city: str) -> dict:
             resp.raise_for_status()
             data = resp.json()
             if data["status"] == "ok":
-                aqi = data["data"]["aqi"]
+                raw_aqi = data["data"]["aqi"]
+                try:
+                    aqi = int(raw_aqi)
+                except (ValueError, TypeError):
+                    raise ValueError(f"Invalid AQI returned from WAQI: {raw_aqi}")
+                    
                 print(f"[WAQI] {city.title()}: AQI={aqi} (live)")
                 return {
                     "city": city,
